@@ -2,10 +2,10 @@ Murraymod adds some new weapons to the game.
 
 These weapons include:
  
-the [Dirt Sword](https://github.com/Murraymon/Murraymod/wiki/Dirt-Sword)
+a [Dirt Sword](https://github.com/Murraymon/Murraymod/wiki/Dirt-Sword)
 
-Tutorial Sword
+the Tutorial Sword
 
-Murraymon's Yoyo
+[Murraymon's Yoyo](https://github.com/Murraymon/Murraymod/wiki/Murraymon's-Yoyo)
 
 with more to be added in time
