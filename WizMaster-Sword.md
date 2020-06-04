@@ -1,0 +1,9 @@
+Added on request of Wizard, or The Wizard, the WizMaster Sword is a Hardmode weapon that is simular to the Enchanted Sword and the Beam Sword, in that it shoots projectiles when swung. It varies in that it has an auto swing, and even a right click function to stab, much like a short sword. Even though it is craftable, it is harder to obtain, as it is an upgrade to the Beam Sword, which has a low chance to drop from Armored Skeletons.  
+
+To craft the WizMaster Sword you combine the Beam Sword with ten mythril or orichalcum bar at a hardmode anvil.  
+
+The sword is verry clearly made to be a referance to the Master Sword from the Legond of Zelda series games made by Nintendo.  The sprite is even admited to be "as close of a copy as could be made without being a compleat copy paste, which was atempted," and even pulls colors from images of the sword found online.  (Plz don't sue, the mod is free haha)  The idea to make it a referance was suggested by Wizard, who, when Murraymon asked his friends if would like something put into the mod, replied "You know what? Just make mine the mastersword!" and so, the mastersword was added.
+
+The tool tip is also a referance to the Legond of Zelda as it says "It's dagerous to go alown, take The Wizard"  Which is a referance to the famouse line turned meme, "It's Dagerous to go alown, take this!" from the first ever Legond of Zelda game.
+
+The sword was supose to require souls to make, as a referance to how in the Zelda game Skyward Sword, the master sword, was made by a devine being. However, this idea was scrapped but may return in a future update.
