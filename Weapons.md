@@ -8,7 +8,7 @@ These weapons include:
 
 [Murraymon's Yoyo](https://github.com/Murraymon/Murraymod/wiki/Murraymon's-Yoyo)
 
-A Recurve Bow
+[A Recurve Bow](https://github.com/Murraymon/Murraymod/wiki/Recurve-Bow)
 
 Dual Sieded Sabers
 
