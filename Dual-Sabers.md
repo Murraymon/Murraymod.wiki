@@ -3,3 +3,5 @@ Dual Sabers, or dubble bladed phasesabers, where added to mod on request of Mose
 Each color has a differnt syled hilt, referancing different characters from the Star Wars franchise, being modled after there respective lightsabers.  They also all have a unique tool tip line, each of wich are also referances to Star War.
 
 There is also the "Meme-Saber" which is a referance to the meme where Darth Maul turns on his light saber to have 20 odd blades.  The Meme-Saber is supose to be unatainable without grinding for days on end, or the use of other mods as it requires 2000 red phaseblades 777 crystal shards and 999 sand blocks.  Oddly enough the Meme saber is swung over the head like a sword, rather than spinning around the charater.  This is because it would be hard to see all the blades if it where spinning.  (It is currently being debated whether or not to give the Meme-Saber it's own page)
+
+(the mod creater would also like tok note that it was **_increadably_** hard to not refure to the phasesabers as lightsabers)
