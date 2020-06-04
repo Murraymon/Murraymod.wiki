@@ -14,4 +14,4 @@ These weapons include:
 
 &
 
-The WizMaster Sword
+[The WizMaster Sword](https://github.com/Murraymon/Murraymod/wiki/WizMaster-Sword)
