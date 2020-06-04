@@ -8,4 +8,10 @@ the Tutorial Sword
 
 [Murraymon's Yoyo](https://github.com/Murraymon/Murraymod/wiki/Murraymon's-Yoyo)
 
-with more to be added in time
+A Recurve Bow
+
+Dual Sieded Sabers
+
+&
+
+The WizMaster Sword
