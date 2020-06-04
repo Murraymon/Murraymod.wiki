@@ -2,7 +2,7 @@ Murraymod adds some new weapons to the game.
 
 These weapons include:
  
-a [Dirt Sword](https://github.com/Murraymon/Murraymod/wiki/Dirt-Sword)
+[a Dirt Sword](https://github.com/Murraymon/Murraymod/wiki/Dirt-Sword)
 
 the Tutorial Sword
 
