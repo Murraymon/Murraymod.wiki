@@ -10,7 +10,7 @@ These weapons include:
 
 [A Recurve Bow](https://github.com/Murraymon/Murraymod/wiki/Recurve-Bow)
 
-Dual Sieded Sabers
+[Dual Sided Sabers](https://github.com/Murraymon/Murraymod/wiki/Double-Bladed-Phasesabers)
 
 &
 
