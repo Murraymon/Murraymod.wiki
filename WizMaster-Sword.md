@@ -8,4 +8,4 @@ The tool tip reads, "It's dagerous to go alown, take The Wizard."  This is a ref
 
 Even the weapons bace damage is a refferance, being 64, in referance to the Nintendo 64 gaming console.
 
-The sword was supose to require souls to make, as a referance to how in the Zelda game Skyward Sword, the master sword was made by a devine being.  However, this idea was scrapped but may return in a future update.  It was also supost to only shoot projectiles when the player was at full health, but this idea was also abandoned on acount of not being able to find the right code to make it work properly.
+The sword was supose to require souls to make, as a referance to how in the Zelda game Skyward Sword, the master sword was made by a devine being.  However, this idea was scrapped but may return in a future update.  It was also supost to only shoot projectiles when the player was at full health, but this idea was also abandoned on acount of not being able to figure out how to code it properly.
