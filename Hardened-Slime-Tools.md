@@ -1,7 +1,8 @@
 The Hardened Slime tools are as set of tools made form combining Slime with copper Tools at a anvil and serve as an early game upgrade to your starting set of tools.
 
 The tools included are
-Hardened Slime Pickaxe
+
+* The Hardened Slime Pickaxe
 
 With more to be added in a future update
 
